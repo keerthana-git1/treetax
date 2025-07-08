@@ -1,3 +1,13 @@
+:root { 
+  --background-color: #6c8f6c; 
+  --default-color: #e4edf5; 
+  --heading-color: #ffffff; 
+  --accent-color: #10a3d7; 
+  --surface-color: #131825; 
+  --contrast-color: #ffffff; 
+}
+
+
 body {
   background-repeat: no-repeat;
   background-size: 1600px 700px;
@@ -32,41 +42,21 @@ body {
   object-fit: cover;
 }
 
-/* nav.navbar {
-  height: 80px; 
-  line-height: 80px; 
-}
-nav.fixed-top {
-  height: 80px;
-}
-.navbar .nav-link {
-  padding-top: 20px;
-  padding-bottom: 20px;
-}
-.navbar {
-  display: flex;
-  align-items: center;
-}
-main {
-  padding-top: 80px; 
-}
-
- */
 
 .background-radial-gradient {
-  background-color: hsl(270, 45%, 40%); /* deep purple background */
+  background-color: hsl(141, 38%, 30%); /* deep purple background */
   background-image: 
     radial-gradient(650px circle at 0% 0%,
-      hsl(218, 41%, 35%) 35%,  
-      hsl(218, 41%, 30%) 35%,  
-      hsl(218, 41%, 20%) 75%,  
-      hsl(218, 41%, 19%) 80%,  
+      hsl(136, 23%, 61%) 35%,  
+      hsl(150, 82%, 9%) 35%,  
+      hsl(140, 38%, 13%) 75%,  
+      hsl(131, 47%, 15%) 80%,  
       transparent 80%),
     radial-gradient(1250px circle at 100% 100%,
-      hsl(218, 41%, 35%) 35%,  /* light purple */
-      hsl(218, 41%, 30%) 35%,  /* medium purple */
-      hsl(218, 41%, 20%) 75%,  /* deeper purple */
-      hsl(218, 41%, 19%) 80%, 
+       hsl(136, 23%, 61%) 35%,  
+      hsl(150, 82%, 9%) 35%,  
+      hsl(140, 38%, 13%) 75%,  
+      hsl(131, 47%, 15%) 80%,  
       transparent 80%);
 }
 
@@ -102,3 +92,13 @@ main {
 .border-bottom { border-bottom: 1px solid #e5e5e5; }
 
 .box-shadow { box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05); }
+
+.custom-footer {
+  background-color: #295742; /* Bootstrap green or replace with any hex code */
+  padding-bottom: 100px;
+}
+
+
+
+
+

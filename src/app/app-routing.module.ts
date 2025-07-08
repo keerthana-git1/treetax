@@ -9,7 +9,7 @@ import { HomePageComponent } from './components/home-page/home-page.component';
 
 import { NoAuthGuard } from './components/admin/no-auth.guard';
 import { LoginComponent } from './components/login/login.component';
-import { PricingComponent } from './components/pricing/pricing.component';
+import { FooterComponent } from './components/footer/footer.component';
 
 const routes: Routes = [
   { path: '', redirectTo: '/home', pathMatch: 'full' },
@@ -19,7 +19,7 @@ const routes: Routes = [
   {path:'admin/home',component:AdminHomeComponent},
   {path:'contacts',component:ContactComponent},
   {path:'about',component:AboutComponent},
-  {path:'pricing',component:PricingComponent}
+  {path:'footer',component:FooterComponent}
   
 ];
 

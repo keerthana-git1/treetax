@@ -14,7 +14,7 @@ import { RouterModule } from '@angular/router';
 import { ContactComponent } from './components/contact/contact.component';
 import { AboutComponent } from './components/about/about.component';
 import { LoginComponent } from './components/login/login.component';
-import { PricingComponent } from './components/pricing/pricing.component';
+import { FooterComponent } from './components/footer/footer.component';
 
 
 
@@ -29,7 +29,7 @@ import { PricingComponent } from './components/pricing/pricing.component';
     AdminHomeComponent,
     ContactComponent,
     AboutComponent,
-    PricingComponent,
+    FooterComponent
 
 
     

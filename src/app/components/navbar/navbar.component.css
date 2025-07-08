@@ -2,3 +2,17 @@
 #contact .card:hover h4 {
   color: #87d37c;
 }
+
+/* Custom hover behavior for dropdown */
+.hover-dropdown:hover .dropdown-menu {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+}
+
+.hover-dropdown .dropdown-menu {
+  display: none;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
