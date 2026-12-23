@@ -105,3 +105,38 @@
   transform: scale(1.8);
   transform-origin: left center;
 }
+
+/* Fix fixed-height navbar breaking mobile menu */
+.navbar {
+  height: auto !important;
+  min-height: 64px;
+}
+
+/* Mobile-only navbar & hero fixes */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background-color: #ffffff;
+    padding: 1rem 0.5rem;
+    margin-top: 0.5rem;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .navbar-collapse .nav-link {
+    padding: 0.6rem 0.5rem;
+  }
+
+  .logo-img {
+    height: 40px !important;
+    transform: scale(1.25) !important;
+    transform-origin: left center;
+  }
+
+  .hero {
+    padding-top: 95px !important;
+  }
+
+  .hero .hero-content h1 {
+    font-size: 2rem !important;
+    line-height: 1.25 !important;
+  }
+}
