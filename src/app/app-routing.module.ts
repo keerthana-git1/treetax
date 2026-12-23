@@ -7,19 +7,22 @@ import { ContactComponent } from './components/contact/contact.component';
 import { HomePageComponent } from './components/home-page/home-page.component';
 
 
-import { NoAuthGuard } from './components/admin/no-auth.guard';
+
+// import { NoAuthGuard } from './components/admin/no-auth.guard';
 import { LoginComponent } from './components/login/login.component';
 import { FooterComponent } from './components/footer/footer.component';
+import { AuthGuard } from './auth.guard';
 
 const routes: Routes = [
   { path: '', redirectTo: '/home', pathMatch: 'full' },
   {path:'home',component:HomePageComponent},
-  {path:'login',component:LoginComponent,canActivate: [NoAuthGuard]},
-  {path:'admin/register',component:AdminRegisterComponent,canActivate: [NoAuthGuard]},
+  {path:'login',component:LoginComponent},
+  {path:'admin/register',component:AdminRegisterComponent},
   {path:'admin/home',component:AdminHomeComponent},
   {path:'contacts',component:ContactComponent},
   {path:'about',component:AboutComponent},
-  {path:'footer',component:FooterComponent}
+  {path:'footer',component:FooterComponent},
+  { path: '**', redirectTo: 'home' }
   
 ];
 

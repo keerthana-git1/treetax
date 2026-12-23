@@ -1,1 +1,9 @@
+.footer-link {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
 
+.footer-link:hover {
+  color: #5eead4;
+}

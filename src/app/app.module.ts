@@ -7,7 +7,7 @@ import { HomePageComponent } from './components/home-page/home-page.component';
 import { AdminRegisterComponent } from './components/admin/admin-register/admin-register.component';
 import { NavbarComponent } from './components/navbar/navbar.component';
 import { FormBuilder, FormsModule, ReactiveFormsModule } from '@angular/forms';
-import { HttpClientModule } from '@angular/common/http';
+import { HTTP_INTERCEPTORS, HttpClientModule } from '@angular/common/http';
 import { AdminHomeComponent } from './components/admin/admin-home/admin-home.component';
 import { AdminService } from './components/admin/admin.service';
 import { RouterModule } from '@angular/router';
@@ -15,6 +15,8 @@ import { ContactComponent } from './components/contact/contact.component';
 import { AboutComponent } from './components/about/about.component';
 import { LoginComponent } from './components/login/login.component';
 import { FooterComponent } from './components/footer/footer.component';
+import { HeaderComponent } from './components/header/header.component';
+import { AuthInterceptor } from './auth.interceptor';
 
 
 
@@ -29,8 +31,8 @@ import { FooterComponent } from './components/footer/footer.component';
     AdminHomeComponent,
     ContactComponent,
     AboutComponent,
-    FooterComponent
-
+    FooterComponent,
+    HeaderComponent,
 
     
   ],
@@ -43,7 +45,7 @@ import { FooterComponent } from './components/footer/footer.component';
     ReactiveFormsModule
   
   ],
-  providers: [],
+  providers: [{ provide: HTTP_INTERCEPTORS, useClass: AuthInterceptor, multi: true }],
   bootstrap: [AppComponent]
 })
 export class AppModule { }

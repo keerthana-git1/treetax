@@ -1,117 +1,98 @@
-<main style ="padding-top: 40px; ">
-<!-- Section: Design Block -->
-<section class="background-radial-gradient overflow-hidden" style ="padding-top: 80px; min-height: 60vh; padding-block-end:40px ;">
+<main style="padding-top: 40px; background-color: #f8fafc; min-height: 100vh; font-family: 'DM Sans', sans-serif;">
+  <section class="overflow-hidden" style="padding-top: 80px; min-height: 85vh; padding-bottom: 40px; background-color: #f8fafc;">
+    <div class="container px-4 py-5 px-md-5 text-center text-lg-start my-5">
+      <div class="row gx-lg-5 align-items-center mb-5">
+        <div class="col-lg-6 mb-5 mb-lg-0" style="z-index: 10">
+          <h1 class="my-4 display-5 fw-bold" style="color: #1e293b; font-family: 'Manrope', sans-serif;">
+            Welcome back to <br />
+            <span style="color: #0f766e;">Treetax</span>
+          </h1>
+          <p class="mb-4" style="color: #475569; font-size: 1.05rem;">
+            Sign in to file your income tax returns, track compliance, and manage your financial records securely in one place.
+          </p>
+        </div>
 
-  <div class="container px-4 py-5 px-md-5 text-center text-lg-start my-5">
-    <div class="row gx-lg-5 align-items-center mb-5">
-      <div class="col-lg-6 mb-5 mb-lg-0" style="z-index: 10">
-        <h1 class="my-5 display-5 fw-bold ls-tight" style="color: hsl(218, 81%, 95%)">
-          The best offer <br />
-          <span style="color: hsl(218, 81%, 75%)">for your business</span>
-        </h1>
-        <p class="mb-4 opacity-70" style="color: hsl(218, 81%, 85%)">
-          Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-          Temporibus, expedita iusto veniam atque, magni tempora mollitia
-          dolorum consequatur nulla, neque debitis eos reprehenderit quasi
-          ab ipsum nisi dolorem modi. Quos?
-        </p>
-      </div>
-
-      <div class="col-lg-6 mb-5 mb-lg-0 position-relative">
-        <div id="radius-shape-1" class="position-absolute rounded-circle shadow-5-strong"></div>
-        <div id="radius-shape-2" class="position-absolute shadow-5-strong"></div>
-
-        <div class="card bg-glass">
-          <div class="card-body px-4 py-5 px-md-5">
-            <form #loginform="ngForm" (ngSubmit)="loginAdmin()">
-
-              <!-- Email input -->
-              <div data-mdb-input-init class="form-outline mb-4">
-                 <input
-              type="email"
-              id="form3Example3"
-              class="form-control form-control-lg"
-              placeholder="Enter a email address"
-              [(ngModel)]="admin.admin_email"
-              name="admin_email"
-              required
-              pattern="^[a-zA-Z0-9+_.-]+@[a-zA-Z0-9.-]+$"
-              required
-              #email="ngModel"
-              [class.is-invalid]="email.invalid && email.touched"
-            />
-              <div *ngIf="email.errors && email.invalid && email.touched">
-              <small class="text-danger" *ngIf="email.errors.required"
-                >Email Id is required field</small
-              >
-              <small class="text-danger" *ngIf="email.errors.pattern"
-                >Enter the valid emailId</small
-              >
-            </div>
-               
-              </div>
-
-              <!-- Password input -->
-              <div data-mdb-input-init class="form-outline mb-4">
-                 <input
-              type="password"
-              id="form3Example4"
-              name="admin_password"
-              class="form-control form-control-lg"
-              placeholder="Enter password"
-              [(ngModel)]="admin.admin_password"
-              #password="ngModel"
-              required
-              [class.is-invalid]="password.invalid && password.touched"
-            />
-            <small
-              class="text-danger" 
-              *ngIf="password.invalid && password.touched"
-              >Password is required field
-            </small>
-              </div>
-
-        
-              <!-- Submit button -->
-              <button type="submit" data-mdb-button-init data-mdb-ripple-init class="btn btn-primary btn-block mb-4">
+        <div class="col-lg-6 mb-5 mb-lg-0 position-relative">
+          <div class="card shadow-sm" style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px;">
+            <div class="card-body px-4 py-5 px-md-5">
+              <h3 class="fw-bold mb-4" style="color: #1e293b; font-family: 'Manrope', sans-serif;">
                 Login
-              </button>
+              </h3>
 
-              <p class="small fw-bold mt-2 pt-1 mb-0">
-              Don't have an account?
-              <a href="/admin/register" class="btn btn-sm  ms-1" style="text-decoration: none;border: 1px solid purple; color: purple;">Sign up</a>
-            </p>
+              <form #loginform="ngForm" (ngSubmit)="loginAdmin()">
+                <!-- Email input -->
+                <div class="mb-4">
+                  <input
+                    type="email"
+                    id="form3Example3"
+                    class="form-control form-control-lg"
+                    placeholder="Enter email address"
+                    [(ngModel)]="admin.admin_email"
+                    name="admin_email"
+                    required
+                    pattern="^[a-zA-Z0-9+_.-]+@[a-zA-Z0-9.-]+$"
+                    #email="ngModel"
+                    [class.is-invalid]="email.invalid && email.touched"
+                  />
+                  <div *ngIf="email.errors && email.invalid && email.touched">
+                    <small class="text-danger" *ngIf="email.errors['required']">
+                      Email Id is required field
+                    </small>
+                    <small class="text-danger" *ngIf="email.errors['pattern']">
+                      Enter a valid email Id
+                    </small>
+                  </div>
+                </div>
 
-              <!-- Register buttons -->
-              <!-- <div class="text-center">
-                <p>or sign up with:</p>
-                <button  type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
-                  <i class="fab fa-facebook-f"></i>
+                <!-- Password input -->
+                <div class="mb-4">
+                  <input
+                    type="password"
+                    id="form3Example4"
+                    name="admin_password"
+                    class="form-control form-control-lg"
+                    placeholder="Enter password"
+                    [(ngModel)]="admin.admin_password"
+                    #password="ngModel"
+                    required
+                    [class.is-invalid]="password.invalid && password.touched"
+                  />
+                  <small class="text-danger" *ngIf="password.invalid && password.touched">
+                    Password is required field
+                  </small>
+                </div>
+
+                <!-- Error Alert -->
+                <div *ngIf="erroMessage" class="alert alert-danger alert-dismissible fade show" role="alert">
+                  {{ erroMessage }}
+                  <button type="button" class="btn-close" (click)="erroMessage = ''" aria-label="Close"></button>
+                </div>
+
+                <!-- Submit button -->
+                <button
+                  type="submit"
+                  [disabled]="loginform.invalid"
+                  class="btn btn-lg w-100 mb-4"
+                  style="background-color: #0f766e; border-color: #0f766e; color: #ffffff; font-family: 'Manrope', sans-serif; font-weight: 700;"
+                >
+                  Login
                 </button>
 
-                <button  type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
-                  <i class="fab fa-google"></i>
-                </button>
-
-                <button  type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
-                  <i class="fab fa-twitter"></i>
-                </button>
-
-                <button  type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
-                  <i class="fab fa-github"></i>
-                </button> 
-              </div>-->
-
-              <div *ngIf="erroMessage" class="alert alert-danger alert-dismissible fade show" role="alert">
-    {{ erroMessage }}
-    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-  </div>
-            </form>
+                <p class="small fw-bold mt-2 pt-1 mb-0" style="color: #475569;">
+                  Don't have an account?
+                  <a
+                    routerLink="/admin/register"
+                    class="btn btn-sm ms-2"
+                    style="text-decoration: none; border: 1px solid #0f766e; color: #0f766e; font-weight: 600;"
+                  >
+                    Sign up
+                  </a>
+                </p>
+              </form>
+            </div>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 </main>
-<!-- Section: Design Block -->

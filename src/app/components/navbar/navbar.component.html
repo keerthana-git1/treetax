@@ -1,73 +1,129 @@
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color: #295742; padding: 1rem; ">
-  <div class="container-fluid">
-    <a class="navbar-brand fw-bold" href="#" style="font-size: 1.8rem; color: #0e2713;"><i>T</i>reetax </a>
+<nav
+  class="navbar navbar-expand-lg navbar-light fixed-top"
+  style="background-color: #ffffff; border-bottom: 1px solid #e2e8f0; box-shadow: 0 2px 12px rgba(15, 41, 66, 0.06); font-family: 'Manrope', sans-serif;"
+>
+  <div class="container">
+    <!-- Treetax Logo -->
+    <a class="navbar-brand d-flex align-items-center" routerLink="/home">
+      <img
+  src="assets/images/treetax-logo.png"
+  alt="Treetax.in"
+  class="logo-img"
+  style="height: 40px; width: auto; object-fit: contain; transform: scale(1.7); transform-origin: left center;"
+/>
+    </a>
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+    <!-- Mobile Menu Toggle -->
+    <button
+      class="navbar-toggler border-0"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNavDropdown"
+      aria-controls="navbarNavDropdown"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
       <span class="navbar-toggler-icon"></span>
     </button>
 
+    <!-- Nav Links -->
     <div class="collapse navbar-collapse" id="navbarNavDropdown">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
         <li class="nav-item">
-          <a class="nav-link fw-bold" href="/about" >About</a> 
+          <a class="nav-link fw-semibold" routerLink="/home" routerLinkActive="active-link">Home</a>
         </li>
         <li class="nav-item">
-         <a class="nav-link fw-bold" href="/contacts" >Contact</a>
+          <a class="nav-link fw-semibold" routerLink="/about" routerLinkActive="active-link">About</a>
         </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" routerLink="/contacts" routerLinkActive="active-link">Contact</a>
+        </li>
+
+        <!-- Services Mega Dropdown -->
         <li class="nav-item dropdown hover-dropdown position-static">
-  <a class="nav-link dropdown-toggle fw-bold" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-    Services
-  </a>
+          <a
+            class="nav-link dropdown-toggle fw-semibold"
+            href="javascript:void(0)"
+            id="servicesDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Services
+          </a>
 
-  <div class="dropdown-menu w-85 mt-0 border-0 shadow-lg" aria-labelledby="servicesDropdown">
-    <div class="container py-4">
-      <div class="row">
-        <!-- Column 1 -->
-        <div class="col-md-4">
-          <h6 class="fw-bold mb-2">Tax Services</h6>
-          <a class="dropdown-item" href="#">ITR Filing</a>
-          <a class="dropdown-item" href="#">DIY Filing</a>
-          <a class="dropdown-item" href="#">Tax Planner</a>
-          <a class="dropdown-item" href="#">Income Tax Notice</a>
-          <a class="dropdown-item" href="#">Appeal</a>
-          <a class="dropdown-item" href="#">Lower Deduction Certificate</a>
-        </div>
+          <div
+            class="dropdown-menu mega-menu mt-0 border-0 shadow-lg"
+            aria-labelledby="servicesDropdown"
+            style="border-top: 3px solid #0f766e !important; border-radius: 0 0 12px 12px;"
+          >
+            <div class="container py-4">
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">Tax Services</h6>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">ITR Filing</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">DIY Filing</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">Tax Planner</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">Income Tax Notice</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">Appeal</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">Lower Deduction Certificate</a>
+                </div>
 
-        <!-- Column 2 -->
-        <div class="col-md-4">
-          <h6 class="fw-bold mb-2">GST & Compliance</h6>
-          <a class="dropdown-item" href="#">GST Filing</a>
-          <a class="dropdown-item" href="#">HUF Registration</a>
-          <a class="dropdown-item" href="#">PF Withdrawal</a>
-          <a class="dropdown-item" href="#">TDS Return Filing</a>
-          <a class="dropdown-item" href="#">Accounting Services</a>
-        </div>
+                <div class="col-md-4">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">GST &amp; Compliance</h6>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">GST Filing</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">HUF Registration</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">PF Withdrawal</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">TDS Return Filing</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">Accounting Services</a>
+                </div>
 
-        <!-- Column 3 -->
-        <div class="col-md-4">
-          <h6 class="fw-bold mb-2">Business Services</h6>
-          <a class="dropdown-item" href="#">Business License Registration</a>
-          <a class="dropdown-item" href="#">Company Registration</a>
-          <a class="dropdown-item" href="#">Legal Services</a>
-          <a class="dropdown-item" href="#">Schedule a Call</a>
-          <a class="dropdown-item" href="#">US Tax Filing</a>
-          <a class="dropdown-item" href="#">MyBizCFO</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</li>
+                <div class="col-md-4">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">Business Services</h6>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">Business License Registration</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">Company Registration</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">Legal Services</a>
+                  <a class="dropdown-item" href="https://wa.me/919848216435?text=Hello%20Treetax,%20I%20would%20like%20to%20schedule%20a%20call" target="_blank" rel="noopener noreferrer">Schedule a Call</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">US Tax Filing</a>
+                  <a class="dropdown-item" routerLink="/home" fragment="services">MyBizCFO</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
       </ul>
 
-      <div *ngIf="isLoggedIn(); else guest">
-     Welcome {{ adminEmail }} 
-    <button class="btn  text-black" style="background-color: rgb(162, 112, 162);"(click)="logout()">Logout</button>
-  </div>
-  <ng-template #guest>
-      <a class="btn btn-info text-white fw-bold" href="/login">
-       Sign up <i class="bi bi-arrow-right"></i>
-      </a>
+      <!-- Auth Buttons -->
+      <div class="d-flex align-items-center gap-3" *ngIf="isLoggedIn(); else guest">
+        <span class="small fw-semibold" style="color: #334155;">
+          <i class="bi bi-person-circle me-1" style="color: #0f766e;"></i>{{ adminEmail }}
+        </span>
+        <button
+          class="btn btn-sm px-3 fw-semibold"
+          style="border: 1.5px solid #dc2626; color: #dc2626; background: transparent; border-radius: 6px;"
+          (click)="logout()"
+        >
+          Logout
+        </button>
+      </div>
+
+      <ng-template #guest>
+        <div class="d-flex align-items-center gap-2">
+          <a
+            class="btn px-3 fw-semibold"
+            style="color: #0f2942; border: 1.5px solid #cbd5e1; border-radius: 6px;"
+            routerLink="/login"
+          >
+            Login
+          </a>
+          <a
+            class="btn px-3 fw-semibold text-white"
+            style="background-color: #0f766e; border-color: #0f766e; border-radius: 6px;"
+            routerLink="/admin/register"
+          >
+            Sign up
+          </a>
+        </div>
       </ng-template>
     </div>
   </div>

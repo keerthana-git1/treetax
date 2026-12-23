@@ -1,10 +1,37 @@
-:root { 
-  --background-color: #6c8f6c; 
+/* :root { 
+  --background-color: #8c9acc; 
   --default-color: #e4edf5; 
   --heading-color: #ffffff; 
   --accent-color: #10a3d7; 
   --surface-color: #131825; 
   --contrast-color: #ffffff; 
+} */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+  --default-font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --heading-font: "Plus Jakarta Sans", sans-serif;
+  --nav-font: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Global Colors */
+:root { 
+  --background-color: #ffffff;
+  --default-color: #475569; /* Slate gray for comfortable reading */
+  --heading-color: #0f2942; /* Deep navy for financial trust */
+  --accent-color: #059669; /* Emerald green for Treetax buttons & highlights */
+  --surface-color: #ffffff;
+  --contrast-color: #ffffff;
+}
+
+/* Nav Menu Colors */
+:root {
+  --nav-color: #334155; /* Dark slate links for clean white navbar */
+  --nav-hover-color: #059669; /* Emerald green on hover/active */
+  --nav-mobile-background-color: #ffffff;
+  --nav-dropdown-background-color: #ffffff;
+  --nav-dropdown-color: #334155;
+  --nav-dropdown-hover-color: #059669;
 }
 
 
@@ -17,7 +44,6 @@ body {
   .container {
   }
 }
-
 @media (min-width: 768px) {
   .container {
   }
@@ -26,12 +52,10 @@ body {
   .container {
   }
 }
-
 @media (min-width: 1200px) {
   .container {
   }
 }
-
 @media (min-width: 1400px) {
   .container {
   }
@@ -43,8 +67,8 @@ body {
 }
 
 
-.background-radial-gradient {
-  background-color: hsl(141, 38%, 30%); /* deep purple background */
+/* .background-radial-gradient {
+  background-color: hsl(141, 38%, 30%); 
   background-image: 
     radial-gradient(650px circle at 0% 0%,
       hsl(136, 23%, 61%) 35%,  
@@ -58,13 +82,13 @@ body {
       hsl(140, 38%, 13%) 75%,  
       hsl(131, 47%, 15%) 80%,  
       transparent 80%);
-}
+} */
 
-.custom-heading {
+/* .custom-heading {
   text-align: center;
   margin-top: 20px; 
   margin-bottom: 40px;
-}
+} */
  /* radial-gradient(650px circle at 0% 0%, hsl(218, 41%, 35%) 15%, hsl(218, 41%, 30%) 35%, hsl(218, 41%, 20%) 75%, hsl(218, 41%, 19%) 80%, transparent 100%), radial-gradient(1250px circle at 100% 100%, hsl(218, 41%, 45%) 15%, hsl(218, 41%, 30%) 35%, hsl(218, 41%, 20%) 75%, hsl(218, 41%, 19%) 80%, transparent 100%); */
 
  html {
