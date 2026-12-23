@@ -40,7 +40,7 @@
 
 .navbar {
   height: 64px;
-  padding: 0 1.5rem;
+  padding: 1 1.5rem;
   align-items: center;
   background-color: #ffffff !important;
   border-bottom: 1px solid #e2e8f0;
@@ -98,7 +98,7 @@
 }
 
 .logo-img {
-  height: 60px !important;
+
   max-height: none !important;
   width: auto !important;
   object-fit: contain;
