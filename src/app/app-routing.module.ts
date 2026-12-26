@@ -14,15 +14,15 @@ import { FooterComponent } from './components/footer/footer.component';
 import { AuthGuard } from './auth.guard';
 
 const routes: Routes = [
-  { path: '', redirectTo: '/home', pathMatch: 'full' },
-  {path:'home',component:HomePageComponent},
+  { path: '', component: HomePageComponent },
+  { path: 'home', redirectTo: '', pathMatch: 'full' },
   {path:'login',component:LoginComponent},
   {path:'admin/register',component:AdminRegisterComponent},
   {path:'admin/home',component:AdminHomeComponent},
   {path:'contacts',component:ContactComponent},
   {path:'about',component:AboutComponent},
   {path:'footer',component:FooterComponent},
-  { path: '**', redirectTo: 'home' }
+  { path: '**', redirectTo: '' }
   
 ];
 

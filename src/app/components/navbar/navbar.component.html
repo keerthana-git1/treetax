@@ -4,13 +4,13 @@
 >
   <div class="container">
     <!-- Treetax Logo -->
-    <a class="navbar-brand d-flex align-items-center" routerLink="/home">
+    <a class="navbar-brand d-flex align-items-center" routerLink="/">
       <img
-  src="assets/images/treetax-logo.png"
-  alt="Treetax.in"
-  class="logo-img"
-  style="height: 40px; width: auto; object-fit: contain; transform: scale(1.7); transform-origin: left center;"
-/>
+        src="assets/images/treetax-logo.png"
+        alt="Treetax.in"
+        class="logo-img"
+        style="height: 40px; width: auto; object-fit: contain; transform: scale(1.7); transform-origin: left center;"
+      />
     </a>
 
     <!-- Mobile Menu Toggle -->
@@ -30,7 +30,7 @@
     <div class="collapse navbar-collapse" id="navbarNavDropdown">
       <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
         <li class="nav-item">
-          <a class="nav-link fw-semibold" routerLink="/home" routerLinkActive="active-link">Home</a>
+          <a class="nav-link fw-semibold" routerLink="/" routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: true }">Home</a>
         </li>
         <li class="nav-item">
           <a class="nav-link fw-semibold" routerLink="/about" routerLinkActive="active-link">About</a>
@@ -59,39 +59,165 @@
           >
             <div class="container py-4">
               <div class="row g-4">
-                <div class="col-md-4">
-                  <h6 class="fw-bold mb-2" style="color: #0f2942;">Tax Services</h6>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">ITR Filing</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">DIY Filing</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">Tax Planner</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">Income Tax Notice</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">Appeal</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">Lower Deduction Certificate</a>
+
+                <!-- Column 1: Registrations & Licenses -->
+                <div class="col-lg-3 col-md-6">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">Registrations &amp; Licenses</h6>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Companies / Private Limited</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">LLP &amp; OPC Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Sole Proprietorship</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Partnership Deed &amp; Firm</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Startup Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">MSME Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Shops &amp; Establishment</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Trade License</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">IEC (Import Export Code)</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">STPI Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Section 8 &amp; Public Ltd</a>
                 </div>
 
-                <div class="col-md-4">
-                  <h6 class="fw-bold mb-2" style="color: #0f2942;">GST &amp; Compliance</h6>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">GST Filing</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">HUF Registration</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">PF Withdrawal</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">TDS Return Filing</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">Accounting Services</a>
+                <!-- Column 2: Income Tax & Filings -->
+                <div class="col-lg-3 col-md-6">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">Income Tax &amp; Filings</h6>
+                  <a class="dropdown-item" routerLink="/" fragment="services">ITR Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Income Tax Advisory</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">DIY Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Tax Planner</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">eTDS / TDS Return Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Partnership Tax Return</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Income Tax Notice</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Appeal &amp; Tax Audit</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Lower Deduction Certificate</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">US Tax Filing</a>
                 </div>
 
-                <div class="col-md-4">
-                  <h6 class="fw-bold mb-2" style="color: #0f2942;">Business Services</h6>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">Business License Registration</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">Company Registration</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">Legal Services</a>
-                  <a class="dropdown-item" href="https://wa.me/919848216435?text=Hello%20Treetax,%20I%20would%20like%20to%20schedule%20a%20call" target="_blank" rel="noopener noreferrer">Schedule a Call</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">US Tax Filing</a>
-                  <a class="dropdown-item" routerLink="/home" fragment="services">MyBizCFO</a>
+                <!-- Column 3: GST, Payroll & Bookkeeping -->
+                <div class="col-lg-3 col-md-6">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">GST, Payroll &amp; Accounts</h6>
+                  <a class="dropdown-item" routerLink="/" fragment="services">GST Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">GST Return Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">GST ITC Reconciliation</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">PAN &amp; TAN Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">HUF Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">EPF Registration &amp; Withdrawal</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">ESIC Registration &amp; Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Payroll &amp; HR Compliance</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Bookkeeping &amp; Accounting</a>
                 </div>
+
+                <!-- Column 4: Compliance, Finance & IP -->
+                <div class="col-lg-3 col-md-6">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">Compliance, Finance &amp; IP</h6>
+                  <a class="dropdown-item" routerLink="/" fragment="services">RBI Compliance</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Company Annual Filing (MCA)</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Director KYC (DIR-3)</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">ADT-1, DPT-3 &amp; LLP Form 11</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Trademark Search &amp; Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Trademark Objection &amp; Renewal</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Investments Advisory</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Loans Assistance</a>
+                  <a
+                    class="dropdown-item fw-semibold mt-1"
+                    style="color: #0f766e;"
+                    href="https://wa.me/919848216435?text=Hello%20Treetax,%20I%20would%20like%20to%20schedule%20a%20call"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-whatsapp me-1" style="color: #25D366;"></i> Schedule a Call
+                  </a>
+                </div>
+
               </div>
             </div>
           </div>
         </li>
-      </ul>
+        <!-- <li class="nav-item dropdown hover-dropdown position-static">
+          <a
+            class="nav-link dropdown-toggle fw-semibold"
+            href="javascript:void(0)"
+            id="servicesDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Services
+          </a>
+
+          <div
+            class="dropdown-menu mega-menu mt-0 border-0 shadow-lg"
+            aria-labelledby="servicesDropdown"
+            style="border-top: 3px solid #0f766e !important; border-radius: 0 0 12px 12px;"
+          >
+            <div class="container py-4">
+              <div class="row g-4">
+
+                Column 1: Business Registration
+                <div class="col-lg-3 col-md-6">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">Business Registration</h6>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Private Limited Company</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">LLP Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">One Person Company (OPC)</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Partnership Firm</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Sole Proprietorship</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Section 8 Company</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Public Limited Company</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Producer Company</a>
+                </div>
+
+                Column 2: Income Tax Services
+                <div class="col-lg-3 col-md-6">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">Income Tax</h6>
+                  <a class="dropdown-item" routerLink="/" fragment="services">ITR Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">DIY Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Tax Planner</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">TDS Return Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Partnership Tax Return</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Income Tax Notice</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Appeal &amp; Tax Audit</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Lower Deduction Certificate</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">US Tax Filing</a>
+                </div>
+
+                Column 3: GST, Payroll & Accounting
+                <div class="col-lg-3 col-md-6">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">GST &amp; Compliance</h6>
+                  <a class="dropdown-item" routerLink="/" fragment="services">GST Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">GST Return Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">GST ITC Reconciliation</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">PAN &amp; TAN Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">HUF Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">HR &amp; Payroll</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">PF &amp; ESI / PF Withdrawal</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Accounting &amp; Bookkeeping</a>
+                </div>
+
+                Column 4: MCA & Trademark
+                <div class="col-lg-3 col-md-6">
+                  <h6 class="fw-bold mb-2" style="color: #0f2942;">MCA &amp; Trademark</h6>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Company Annual Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Director KYC (DIR-3)</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">ADT-1 &amp; DPT-3 Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">LLP Form 11 Filing</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Trademark Search</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Trademark Registration</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Trademark Objection</a>
+                  <a class="dropdown-item" routerLink="/" fragment="services">Trademark Renewal</a>
+                  <a
+                    class="dropdown-item fw-semibold mt-1"
+                    style="color: #0f766e;"
+                    href="https://wa.me/919848216435?text=Hello%20Treetax,%20I%20would%20like%20to%20schedule%20a%20call"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-whatsapp me-1" style="color: #25D366;"></i> Schedule a Call
+                  </a>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </li>-->
+      </ul> 
 
       <!-- Auth Buttons -->
       <div class="d-flex align-items-center gap-3" *ngIf="isLoggedIn(); else guest">
